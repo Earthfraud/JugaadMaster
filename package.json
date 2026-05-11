@@ -1,0 +1,21 @@
+{
+  "name": "jugaadmaster",
+  "version": "1.0.0",
+  "description": "JugaadMaster — Turn E-Waste Into Awesome DIY Projects",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.js",
+    "cap:init": "npx cap init JugaadMaster com.jugaadmaster.app --web-dir www",
+    "cap:add:android": "npx cap add android",
+    "cap:copy": "node build.js && npx cap copy",
+    "cap:sync": "node build.js && npx cap sync",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1"
+  }
+}
